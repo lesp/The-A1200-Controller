@@ -21,6 +21,9 @@ So far I have seen:
 
 ## Get to The Point Les!
 
+<iframe width="467" height="831" src="https://www.youtube.com/embed/VFApqb6Z7oA" title="Building a new #TheA1200 USB joystick." frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+
 Ok! The bundled controller is good, but when I had an Amiga I used a joystick. So, I made my own.
 
 ## The Idea?
