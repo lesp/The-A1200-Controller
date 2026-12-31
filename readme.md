@@ -30,4 +30,13 @@ Ok! The bundled controller is good, but when I had an Amiga I used a joystick. S
 
 ## The Hardware
 
+| Product name | URL | Price (31/12/2026) |
+|---|---|---|
+| Junction Box, IP65 Electrical Enclosure 200x120x56mm | https://www.amazon.co.uk/dp/B08NT4XV68 | £10.45 |
+| 2 x Black Bat Tops | https://www.amazon.co.uk/dp/B0812Z7X47 | £8.29|
+| 2 x Acid Green Bat Tops | https://www.amazon.co.uk/dp/B08NT4XV68 | £7.19 |
+| Pimoroni Tiny 2040 | https://shop.pimoroni.com/products/tiny-2350 | £7.80 |
+
+Note: I used an old Tiny 2040, but they are no longer in stock. a Tiny 2350 has been substituted and should work in exactly the same way.
+
 ## The Software
