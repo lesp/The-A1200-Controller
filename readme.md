@@ -44,4 +44,8 @@ Note: I used an old Tiny 2040, but they are no longer in stock. a Tiny 2350 has 
 ![The template that I created in Inkscape to make sure the buttons were in the right place](Images/Inkscape.png)
 Measure twice, screw up once...right? 
 
+I created a template in Inkscape, based on the measurements of the case lid. I neglected to take into consideration that the lid sits on a thicker section of wall present on the case bottom. It also extended out enough to ruin my first hole. I made the hole bigger, and the cover seems to hide my mistake.
+[Download the template](Assets/template.svg)
+
+
 ## The Software
