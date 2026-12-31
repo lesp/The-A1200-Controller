@@ -52,3 +52,5 @@ I created a template in Inkscape, based on the measurements of the case lid. I n
 
 
 ## The Software
+
+I am using [CircuitPython](https://circuitpython.org/board/pimoroni_tiny2040/) for the Tiny 2040 as it can emulate a USB controller with relative ease.
