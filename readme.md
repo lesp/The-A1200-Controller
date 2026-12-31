@@ -23,7 +23,6 @@ So far I have seen:
 
 [![Building a new #TheA1200 USB joystick](https://img.youtube.com/vi/VFApqb6Z7oA/hqdefault.jpg)](https://www.youtube.com/watch?v=VFApqb6Z7oA)
 
-
 Ok! The bundled controller is good, but when I had an Amiga I used a joystick. So, I made my own.
 
 ## The Idea?
@@ -38,5 +37,11 @@ Ok! The bundled controller is good, but when I had an Amiga I used a joystick. S
 | Pimoroni Tiny 2040 | https://shop.pimoroni.com/products/tiny-2350 | £7.80 |
 
 Note: I used an old Tiny 2040, but they are no longer in stock. a Tiny 2350 has been substituted and should work in exactly the same way.
+
+### Building The Joystick
+
+**The Template**
+![The template that I created in Inkscape to make sure the buttons were in the right place](Images/Inkscape.png)
+Measure twice, screw up once...right? 
 
 ## The Software
