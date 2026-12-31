@@ -1,5 +1,6 @@
 # Project 1: Building a Better The A1200 Controller
 
+
 ## The Idea?
 For Christmas 2026, I bought myself TheA1200, a 1:1 scale replica of the Commodore Amiga 1200.
 Typically I don't buy emulation consoles or computers. After all, it is rather easy to emulate retro machines with even a Raspberry Pi or an old laptop. 
@@ -35,6 +36,8 @@ Ok! The bundled controller is good, but when I had an Amiga I used a joystick. S
 | 2 x Black Bat Tops | https://www.amazon.co.uk/dp/B0812Z7X47 | £8.29|
 | 2 x Acid Green Bat Tops | https://www.amazon.co.uk/dp/B08NT4XV68 | £7.19 |
 | Pimoroni Tiny 2040 | https://shop.pimoroni.com/products/tiny-2350 | £7.80 |
+| Mini Arcade Buttons | https://shop.pimoroni.com/products/mini-arcade-buttons | £1.50 each |
+| Bigger Arcade Buttons | https://shop.pimoroni.com/products/colourful-arcade-buttons | £1.50 each |
 
 Note: I used an old Tiny 2040, but they are no longer in stock. a Tiny 2350 has been substituted and should work in exactly the same way.
 
