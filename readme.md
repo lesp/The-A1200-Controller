@@ -59,9 +59,44 @@ CircuitPython can emulate a USB controller with relative ease, making it the ide
 ### Details of How The Code Works
 
 1. **We start by importing a series of modules (pre-written Python code) that enable extra functionality:**
-   - **Struct:** 
+   - **Struct:** A built-in module that turns Python numbers into raw bytes laid out in a fixed format.
+   - **Time:** Used to control how often the code scans for button presses.
+   - **Board:** The software interface to enable access and control of the GPIO.
+   - **Digitalio:** A module that makes working with the GPIO much easier.
+   - **USB_hid:** A module to create Human Interface Devices (HID) like game controllers, mice and keyboards in CircuitPython.
 
+    ``` python
+    import struct
+    import time
+    import board
+    import digitalio
+    import usb_hid
+    ```
 
+2. **Create a `list` of `tuples` that contain the direction controls.** Each tuple has the direction, GPIO pin, and the minimum and maximum values for an axes. The digital direction pad on The A1200 controller sends X and Y values when pressed, but it is a digital pad...weird.
+
+    ``` python
+    directions = [
+        ("UP",    board.GP0,    0, -127),
+        ("DOWN",  board.GP1,    0,  127),
+        ("LEFT",  board.GP2, -127,    0),
+        ("RIGHT", board.GP3,  127,    0),
+    ]
+    ```
+3. **Create a `list` of `tuples` for the lettered buttons and for `MENU` and `HOME`.** These are true digital buttons, and so we only need to specify their name, GPIO reference and the button number.
+
+    ``` python
+    buttons = [
+        ("X",    board.GP4,  3),
+        ("Y",    board.GP5,  0),
+        ("A",    board.GP6,  2),
+        ("B",    board.GP7,  1),
+        ("L",    board.GP26, 4),
+        ("R",    board.GP27, 5),
+        ("MENU", board.GP28, 6),
+        ("HOME", board.GP29, 5),
+    ]   
+    ```
 
 ## Complete Code Listing
 
